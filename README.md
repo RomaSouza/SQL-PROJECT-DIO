@@ -8,6 +8,8 @@ Relational database project designed for an e-commerce system, covering customer
 
 This project implements a structured and normalized database using SQL, focusing on data integrity, scalability, and clear business rules. It supports both individual (CPF) and company (CNPJ) customers, along with full product lifecycle management.
 
+(PS. There are two scripts because the non refined one was the original one that the tutor helped us do. The Refined version has some modifications that she asked for.)
+
 ---
 
 ## 🛠️ Tech Stack
@@ -115,6 +117,8 @@ Lists all products provided by each supplier with quantities.
 ## 📌 Visão Geral
 
 Projeto de banco de dados relacional para um sistema de e-commerce, com foco em integridade, escalabilidade e organização dos dados.
+
+(PS. Tem dois scripts porque a versão não refinada foi a que a tutora orintou a fazer de primeira mão. A versão refinada tem algumas mudanças que a mesma solicitou a gente a fazer e algumas queries a mais.)
 
 ---
 
